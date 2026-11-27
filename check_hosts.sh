@@ -7,7 +7,7 @@ verifyIP()
 
 cat /etc/hosts | while read x y z
 do
-	if [ -n "$x" ] && [ "${x:0:1}" != "#"]
+	if [ -n "$x" ] && [ "${x:0:1}" != "#" ]
 	then
 		echo "$y ($x)"
 		verifyIP "$y" "$x" 8.8.8.8
